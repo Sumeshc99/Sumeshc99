@@ -1,113 +1,114 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=230&section=header&text=SUMESH&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20%7C%20MOBILE%20APP%20DEVELOPER&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=230\&section=header\&text=SUMESH\&fontSize=70\&fontColor=ffffff\&fontAlignY=38\&desc=FULL%20STACK%20%7C%20MOBILE%20APP%20DEVELOPER\&descAlignY=60\&descSize=17)" width="100%" />
+<div align="center">
 
-# Hey, I'm Sumesh 👋
+# Hey, I'm Sumesh Chaure 👋
 
-### Building Digital Experiences That Make a Difference.
+### Full-Stack Developer | React Native Developer
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=React+Native+Developer+%F0%9F%93%B1;Full+Stack+Developer+%F0%9F%92%BB;Node.js+%26+MongoDB+Enthusiast;Turning+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=650\&lines=React+Native+Developer+%F0%9F%93%B1;Full+Stack+Developer+%F0%9F%92%BB;Node.js+%26+MongoDB+Enthusiast;Turning+Ideas+Into+Reality+%F0%9F%9A%80)" />
+Building scalable web applications, powerful APIs, and beautiful mobile experiences.
 
-\<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=React+Native+Developer;MERN+Stack+Developer;Building+Web+%26+Mobile+Apps;Turning+Ideas+Into+Products" />
 
-\
+<br/>
 
+<a href="https://github.com/Sumeshc99">
+  <img src="https://img.shields.io/badge/GitHub-Sumeshc99-181717?style=for-the-badge&logo=github" />
+</a>
 
-\</div>
-
----
-
-## ⚡ WHO AM I?
-
-```javascript
-const sumesh = {
-    role: "Full Stack & React Native Developer",
-    passion: ["Mobile Apps", "Web Development", "Backend Systems"],
-    frontend: ["React.js", "React Native", "TypeScript"],
-    backend: ["Node.js", "Express.js", "REST APIs"],
-    database: ["MongoDB", "Firebase"],
-    tools: ["Git", "GitHub", "Postman", "Xcode", "Android Studio"],
-    mindset: "Build. Learn. Improve. Repeat."
-};
-```
-
-- 🚀 Building scalable web and mobile applications.
-- 📱 Developing Android and iOS apps using React Native CLI.
-- ⚙️ Creating backend services and REST APIs.
-- 💡 Exploring better architecture, performance and clean code.
-- 🎯 Focused on turning ideas into production-ready products.
+</div>
 
 ---
 
-## 🧰 TECH ARSENAL
+## 👨‍💻 About Me
 
-\<div align="center">
+I'm a developer passionate about building modern, user-friendly and scalable applications.
 
-### FRONTEND & MOBILE
-
-\<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind)" />
-
-### BACKEND & DATABASE
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,redis](https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,redis)" />
-
-### TOOLS & DEVELOPMENT
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,apple,postman,npm,yarn](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,apple,postman,npm,yarn)" />
-
-\</div>
+- 📱 Developing cross-platform mobile applications with React Native CLI.
+- 🌐 Building responsive web applications using React.js and TypeScript.
+- ⚙️ Developing backend services with Node.js and Express.js.
+- 🗄️ Working with MongoDB and REST APIs.
+- 🚀 Interested in real-world products, scalable architecture and clean code.
+- 🎯 Always learning, building and improving.
 
 ---
 
-## 📊 GITHUB PERFORMANCE
+## 🛠️ Tech Stack
 
-\<div align="center">
+### Frontend & Mobile
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sumeshc99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sumeshc99\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<p>
+<img src="https://skillicons.dev/icons?i=react,reactnative,typescript,javascript,html,css,tailwind,vite" />
+</p>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sumeshc99&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sumeshc99\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+### Backend & Database
 
-\<br/>\<br/>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,redis" />
+</p>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Sumeshc99&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sumeshc99\&theme=tokyonight\&hide_border=true)" />
+### Tools & Platforms
 
-\</div>
-
----
-
-## 🔥 CONTRIBUTION GRAPH
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sumeshc99&bg_color=0d1117&color=00d4ff&line=0077ff&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sumeshc99\&bg_color=0d1117\&color=00d4ff\&line=0077ff\&point=ffffff\&area=true\&hide_border=true)" width="100%" />
-
-\</div>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,xcode,postman,npm,yarn" />
+</p>
 
 ---
 
-## 🎯 CURRENT FOCUS
+## 🚀 What I Build
 
-- Building high-quality cross-platform applications.
-- Improving backend scalability and API performance.
-- Exploring modern development tools and technologies.
-- Writing maintainable and reusable code.
+| Area | Technologies |
+|---|---|
+| Mobile Applications | React Native, Android, iOS |
+| Web Applications | React.js, TypeScript, Tailwind CSS |
+| Backend Development | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| APIs & Integration | REST APIs, Firebase |
+| Development Workflow | Git, GitHub, Postman |
 
 ---
 
-## 🤝 LET'S CONNECT
+## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Sumeshc99](https://github.com/Sumeshc99)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sumeshc99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sumeshc99&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<br/>\<br/>
+<br/>
 
-### 💙 CODE • CREATE • INNOVATE
+<img src="https://streak-stats.demolab.com?user=Sumeshc99&theme=tokyonight&hide_border=true" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:090979,100:020024&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D4FF,50:090979,100:020024\&height=120\&section=footer)" width="100%" />
+</div>
 
-\</div>
+---
+
+## 🏆 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sumeshc99&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Sumeshc99">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="mailto:sumeshchaure99@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💡 "Great software is built with curiosity, consistency and creativity."
+
+<img src="https://komarev.com/ghpvc/?username=Sumeshc99&style=flat-square&color=blue" />
+
+</div>
